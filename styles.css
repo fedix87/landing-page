@@ -1,6 +1,10 @@
+body{
+    margin: 0;
+}
+
 .hero{
-    background-color: rgb(42, 42, 70);
-    height: 100vh;
+    background-color: rgb(26, 26, 44);
+    height: 80vh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -9,18 +13,25 @@
 .header{
     display: flex;
     justify-content: space-between;
+    align-items: baseline;
     width: 70vw;
-    margin: 20px 0;
+    margin: 0;
+    padding: 0;
 }
 
-.logo{
-    
+.logo p{
+    font-size: 32px;
+    color: rgb(221, 220, 220);
+    font-family: Helvetica;
+    font-weight: 600;
 }
 
 .nav a {
     text-decoration: none;
     color: rgb(221, 220, 220);
     font-size: 24px;
+    font-family: Roboto;
+    transition: color 0.3s ease;
 }
 
 .nav a:hover{
@@ -31,4 +42,63 @@
 .nav{
     display: flex;
     gap: 30px;
+}
+
+.hero-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 70vw;
+    margin: auto;
+    gap: 50px;
+}
+
+.hero-project{
+
+}
+
+h1{
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 48px;
+    margin: 0;
+}
+
+.left p{
+    color: white;
+    font-size: 1em;
+    line-height: 20px;
+    margin-bottom: 30px;
+    font-family: Helvetica;
+}
+
+.left{
+    width: 50%;
+}
+
+.right{
+    width: 400px;
+    height: 250px;
+    background-color: grey;
+    border-radius: 20px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(38, 126, 197);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-family: Helvetica;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.btn:hover{
+    color: white;
+    background-color: blue;
+    transform: scale(1.1);
 }
