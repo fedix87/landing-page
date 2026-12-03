@@ -114,7 +114,7 @@ h1{
     align-items: center;
 }
 
-h2{
+#progetti h2{
     margin-top: 60px;
     font-size: 40px;
     font-family: Helvetica;
@@ -142,4 +142,28 @@ h2{
     text-align: center;
 }
 
+/* section Quote */
+
+.quote-section{
+    background-color: rgb(192, 213, 231);
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cite{
+    width: 70vw;
+}
+
+.cite h2{
+    font-weight: 200;
+    font-size: 32px;
+}
+.cite p{
+    text-align: right;
+    font-weight: 800;
+    font-size: 20px;
+    margin-right: 100px;
+}
 
