@@ -55,10 +55,6 @@ body{
     gap: 50px;
 }
 
-.hero-project{
-
-}
-
 h1{
     color: white;
     font-weight: bold;
@@ -206,5 +202,20 @@ h1{
 .cta-left h2{
     color: white;
     margin-bottom: 0;
+    font-family: Helvetica;
+}
+
+/* footer */
+
+.footer{
+    height: 10vh;
+    background-color: rgb(26, 26, 44);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer p{
+    color: rgb(221, 220, 220);
     font-family: Helvetica;
 }
