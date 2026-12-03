@@ -153,7 +153,7 @@ h1{
 }
 
 .cite{
-    width: 70vw;
+    width: 50%;
 }
 
 .cite h2{
@@ -167,3 +167,44 @@ h1{
     margin-right: 100px;
 }
 
+/* section cta */
+
+.cta{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+
+.card-cta{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(24, 118, 172, 0.788);
+    border-radius: 20px;
+    padding: 20px 100px;
+    gap: 100px;
+    height: 30%;
+}
+
+.btn-cta{
+    text-decoration: none;
+    border: 2px solid white;
+    padding: 5px 20px;
+    border-radius: 6px;
+    color: white;
+    font-size: 18px;
+    font-family: Helvetica;
+}
+
+.cta-left p{
+    margin-top: 0;
+    color: white;
+    font-family: Helvetica;
+}
+
+.cta-left h2{
+    color: white;
+    margin-bottom: 0;
+    font-family: Helvetica;
+}
